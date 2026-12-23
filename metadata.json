@@ -1,0 +1,6 @@
+{
+  "name": "UK Viral Street Interview Studio",
+  "description": "Generate locked-format vertical 9:16 viral street-interview video packs with Flow-safe prompts, dialogue word counters, captions, reference cleaning, saved packs library, and edit checklist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
